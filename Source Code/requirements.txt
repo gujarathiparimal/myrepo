@@ -1,0 +1,26 @@
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart      # needed by FastAPI to receive file uploads
+pydantic
+pydantic-settings     # reads settings from the .env file
+
+# Document processing
+pdfplumber            # text extraction from digital PDFs
+python-docx           # reads text and tables from Word (.docx) files
+pypdf                 # PDF checks (corrupt / password protected)
+cryptography          # lets pypdf open/inspect AES-encrypted PDFs
+pypdfium2             # renders scanned PDF pages to images (used for OCR)
+pillow                # image checks
+
+# GenAI
+google-genai          # Gemini SDK: chat, embeddings, vision, TTS
+chromadb              # local vector database
+
+# Audio
+pyttsx3               # offline text-to-speech fallback (Windows voices)
+
+# Frontend
+streamlit
+requests              # the UI calls the FastAPI backend with this
+httpx                 # network errors raised by the Gemini SDK are caught in app/llm and app/tts

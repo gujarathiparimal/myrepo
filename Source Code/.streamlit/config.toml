@@ -1,0 +1,14 @@
+[server]
+# Do not open a browser window and do not ask for an email address on the first run (so a fresh
+# setup is never blocked by a prompt). The README tells the learner to open http://localhost:8501.
+headless = true
+# Uploads above this size (MB) are refused by the web page itself; the backend also checks.
+maxUploadSize = 10
+
+[client]
+# "minimal" hides the Deploy button and the three-dot developer menu next to it (they are for developers, not learners).
+toolbarMode = "minimal"
+
+[browser]
+# Do not send anonymous usage statistics.
+gatherUsageStats = false

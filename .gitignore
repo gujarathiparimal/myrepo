@@ -1,0 +1,18 @@
+# Local environments and secrets
+.env
+.venv/
+**/.venv/
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated runtime data
+**/data/
+**/audio/
+
+# Large project resources not required as source
+Resources/
