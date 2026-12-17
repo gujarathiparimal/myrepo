@@ -14,5 +14,3 @@ __pycache__/
 **/data/
 **/audio/
 
-# Large project resources not required as source
-Resources/
